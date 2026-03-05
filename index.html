@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ghost Prank</title>
+
+<style>
+body{
+background:black;
+margin:0;
+overflow:hidden;
+font-family: 'Creepster', cursive;
+}
+
+/* google scary font */
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+
+#ghost{
+position:absolute;
+top:40%;
+left:-200px;
+width:120px;
+height:150px;
+background:white;
+border-radius:60px 60px 20px 20px;
+animation:moveGhost 5s linear forwards;
+}
+
+#ghost:before,#ghost:after{
+content:"";
+position:absolute;
+background:black;
+width:15px;
+height:20px;
+border-radius:50%;
+top:40px;
+}
+
+#ghost:before{ left:30px; }
+#ghost:after{ right:30px; }
+
+#text{
+position:absolute;
+top:50%;
+width:100%;
+text-align:center;
+font-size:60px;
+color:red;
+display:none;
+text-shadow:0 0 20px red,0 0 40px darkred;
+}
+
+/* ghost move */
+@keyframes moveGhost{
+0%{left:-200px;}
+100%{left:110%;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="ghost"></div>
+
+<div id="text"> KIREH SOYTAN</div>
+
+<script>
+setTimeout(function(){
+document.getElementById("text").style.display="block";
+},5000);
+</script>
+
+</body>
+</html>
